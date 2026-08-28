@@ -1,5 +1,5 @@
-FROM rustfs/rustfs:latest
-LABEL description="rustfs:latest"
+FROM rustfs/cli:latest
+LABEL description="rustfs:cli"
 
 # crpi-8kvyt6flnal17nk5.cn-beijing.personal.cr.aliyuncs.com/liveno/rustfs:cli
 
